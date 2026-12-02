@@ -10,28 +10,7 @@ Repositório com os trabalhos práticos da unidade curricular de **Modelação d
 - Implementar lógica no servidor com procedimentos (`PROCEDURE`) e funções (`FUNCTION`).
 - Integrar uma aplicação externa com a base de dados, neste caso em Java via JDBC, e receber dados de dispositivos através de MQTT.
 
-## Estrutura do repositório
-
-```
-.
-├── sqlScripts/
-│   ├── Examples/              Exercícios das primeiras aulas
-│   │   ├── class 0/           Primeiro contacto com MySQL (criar tabela, insert, select, update)
-│   │   └── class 1/           Exercício da 1.ª aula (restrições com CHECK) e script da aula
-│   ├── Reverse Engeneering/   Modelos do MySQL Workbench (.mwb) e versão do script do trabalho
-│   ├── ScriptFinalTrab1.sql   Script do trabalho final
-│   └── ScriptFinalTrab1P.sql  Script do trabalho final com procedimentos e funções
-└── JavaDataGen/               Aplicação Java para gerar dados e interrogar a base de dados
-    ├── Main.java
-    ├── RandomDataGen.java
-    ├── MySQL_Integration.java
-    ├── MQTTLibrary.java
-    └── Data/                  Ficheiros de texto usados na geração de dados aleatórios
-```
-
-## O que foi feito
-
-### Trabalho prático: base de dados de edifícios inteligentes
+## Trabalho prático: base de dados de edifícios inteligentes
 
 O trabalho final modela uma empresa que instala e gere sistemas de automação em edifícios (base de dados `smart_buildingsdb`). O modelo inclui clientes, instalações, dispositivos de entrada e de saída, contratos, descrição dos serviços e faturas. O modelo foi desenhado no MySQL Workbench e os ficheiros `.mwb` estão em `sqlScripts/Reverse Engeneering/`.
 
